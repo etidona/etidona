@@ -10,7 +10,6 @@ That's why now I'm moving into IT, looking for an entry-level role in support, h
 
 ### Beside Photography and IT
 
-- **Night receptionist** at the Acacia Palace Hotel, Ragusa (2024): alone at night, handling check-ins, phone calls and guests' requests, in Italian and English.
 - **Teacher** of photography courses, and of a professional training course on lighting and special effects in cinema (C.E.S.F.Or, 2010).
 - **Wartoy** (co-founder): a cultural association for information and cooperation in North Kivu, Democratic Republic of the Congo. Field missions, photo and video reportage on child soldiers and mining, exhibitions and university seminars. For the **INKIVU** project, an information project from and for North Kivu, I worked on the geolocation and visual documentation of attacks by armed groups.
 - **Slowtrade srls** (co-founder): fair trade of coffee with villages in North Kivu, under the Kyondo Coffee® brand. Green Pride Award 2018 from the Univerde Foundation.
