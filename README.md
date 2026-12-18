@@ -19,7 +19,7 @@ That's why now I'm moving into IT, looking for an entry-level role in support, h
 
 I run a small home lab on recycled hardware, where I try out anything I want to learn:
 
-- **LaCie 5big Pro NAS** with OpenMediaVault and Docker Compose: Immich, Jellyfin, Jellyseerr, Syncthing, Calibre, SilverBullet, digiKam, PiGallery2, qBittorrent
+- **LaCie 5big Pro NAS** with OpenMediaVault and Docker Compose: Immich, Jellyfin, Jellyseerr, Syncthing, Calibre, digiKam, PiGallery2, qBittorrent
 - **Asus Eee PC** with Debian 13 and Docker: Pi-hole, Home Assistant, and an AirPlay server connected to a sound card for music
 
 ### Skills
@@ -46,7 +46,7 @@ I run a small home lab on recycled hardware, where I try out anything I want to 
 
 ### Learning
 
-- Selected for the "Responsabile di Sistemi Informativi" (IT systems manager) course at the Steve Jobs Academy, Ragusa (starting soon)
+- Attending the "Responsabile di Sistemi Informativi" (IT systems manager) course at the Steve Jobs Academy, Ragusa: a two-year, full-time ITS course (EQF level 5)
 - Preparing for the LPIC-1 certification
 - Next: Kubernetes
 
