@@ -46,7 +46,7 @@ I run a small home lab on recycled hardware, where I try out anything I want to 
 
 ### Learning
 
-- Attending the "Responsabile di Sistemi Informativi" (IT systems manager) course at the Steve Jobs Academy, Ragusa: a two-year, full-time ITS course (EQF level 5)
+- Attending the "Responsabile di Sistemi Informativi" (IT systems manager) course at the Steve Jobs Academy, Ragusa: a two-year ITS course (EQF level 5)
 - Preparing for the LPIC-1 certification
 - Next: Kubernetes
 
